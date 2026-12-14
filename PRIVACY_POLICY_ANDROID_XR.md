@@ -1,10 +1,10 @@
-# Privacy Policy for VisionTime on Android XR
+# Privacy Policy for VisionTime on Android (phones, tablets and Android XR)
 
-**Last Updated:** November 5, 2026
+**Last Updated:** December 14, 2026
 
 ## Overview
 
-VisionTime ("the App") is a personal entertainment tracking application for Android XR, available on Android XR headsets and wired XR glasses through Google Play. The App is published by **Meshy** ("we", "our", "us"); the person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France. We are committed to protecting your privacy and being transparent about how the App handles your data.
+VisionTime ("the App") is a personal entertainment tracking application for Android, available through Google Play on Android phones and tablets and on Android XR headsets and wired XR glasses. It is the same app, with the same data practices, on every one of these devices. The App is published by **Meshy** ("we", "our", "us"); the person responsible for your data (the data controller) is **Ahmed Dalhi**, based in France. We are committed to protecting your privacy and being transparent about how the App handles your data.
 
 ## Data Collection
 
@@ -65,7 +65,7 @@ We do **not**:
 
 You can:
 - **Delete your data** by uninstalling the App, or with **Clear storage** in the system's app settings — every local copy is removed immediately, and there is no cloud copy to worry about.
-- **Export your data** at any time from **Settings → Backup → Export Library** as a portable JSON file, and re-import it later — in VisionTime on Android XR, Meta Quest, or Apple devices.
+- **Export your data** at any time from **Settings → Backup → Export Library** as a portable JSON file, and re-import it later — in VisionTime on an Android phone, tablet or XR device, Meta Quest, or Apple devices.
 - **Revoke notification permission** at any time from the system Settings.
 
 ## Permissions Requested
@@ -73,7 +73,7 @@ You can:
 - **Internet access** — required to fetch content information and images from TMDb.
 - **Notifications** — optional; used only for release alerts and achievement unlocks. If you decline, the App continues to work silently.
 
-VisionTime does not request access to the camera, microphone, location, contacts, files outside its own sandbox, or any advertising identifier. Jetpack XR, the Android XR framework the App is built on, does not need any of these for the App's panel and navigation.
+VisionTime does not request access to the camera, microphone, location, contacts, files outside its own sandbox, or any advertising identifier — on a phone, a tablet or an XR device alike. Jetpack XR, the Android XR framework the App is built on, does not need any of these for the App's panel and navigation.
 
 ## Children's Privacy
 
@@ -96,4 +96,4 @@ We aim to respond within 48 hours.
 ---
 
 *VisionTime uses the TMDb API but is not endorsed or certified by TMDb.*
-*VisionTime is not affiliated with Google LLC. Android XR is a trademark of Google LLC.*
+*VisionTime is not affiliated with Google LLC. Android and Android XR are trademarks of Google LLC.*
