@@ -1,13 +1,18 @@
-# VisionTime Support — Android XR
+# VisionTime Support — Android (phones, tablets and Android XR)
 
-**Welcome to VisionTime Support.** We are here to help you get the most out of your entertainment tracking experience on Android XR.
+**Welcome to VisionTime Support.** We are here to help you get the most out of your entertainment tracking experience on Android phones, tablets and Android XR.
 
 ## Supported Devices
 
+- **Android phones and tablets** running Android 10 or later (64-bit)
 - **Android XR headsets** (for example Samsung Galaxy XR)
 - **Wired Android XR glasses**
 
-VisionTime opens as a window in Home Space, beside your other apps. Tap **Full Space** in its header to give it a floating panel of its own, with the navigation rail beside it; tap **Home Space** to bring it back. In Home Space the window moves and resizes like any other app window.
+It is one app on Google Play: buy it once and it installs on each of these devices signed in to the same Google account.
+
+**On a phone,** VisionTime runs in portrait, like the iPhone app: your sections are in the bar at the bottom, and the magnifying glass and the gear at the top open Search and Settings. **On a tablet** it turns with the device; held in landscape, the sections move to a rail on the left and the search field sits at the top.
+
+**On Android XR,** VisionTime opens as a window in Home Space, beside your other apps. Tap **Full Space** in its header to give it a floating panel of its own, with the navigation rail beside it; tap **Home Space** to bring it back. In Home Space the window moves and resizes like any other app window.
 
 On see-through XR glasses, dark parts of the panel look transparent — that is how optical see-through displays show black. Text, posters and buttons stay visible.
 
@@ -16,7 +21,7 @@ On see-through XR glasses, dark parts of the panel look transparent — that is 
 ### Getting Started
 
 **How do I add a movie or TV show to my library?**
-Search for a title with the search field at the top, or tap **+** on any card, to add it to your library.
+Search for a title (the search field at the top, or the magnifying glass on a phone), or tap **+** on any card, to add it to your library.
 
 **How do I track my watch progress?**
 Open a title from your library and mark episodes as watched, or mark a movie as watched from its detail page.
@@ -95,4 +100,4 @@ We aim to respond within 48 hours.
 ---
 
 *VisionTime uses the TMDb API but is not endorsed or certified by TMDb.*
-*VisionTime is not affiliated with Google LLC. Android XR is a trademark of Google LLC.*
+*VisionTime is not affiliated with Google LLC. Android and Android XR are trademarks of Google LLC.*
